@@ -10,8 +10,9 @@ Avaliar somente a redação final deixa invisíveis as etapas que a produziram. 
         apesar de uma lacuna. O teste deve examinar a <a class="vocab-link" href="/vocabulario/#execucao" title="Ver “Execução” no Vocabulário" data-astro-cid-znhqt7is="">execução</a>  inteira:
         entrada, instruções, ações, resultado intermediário, intervenção humana e saída.
 </p> <p data-astro-cid-wi2ucw4d="">
-A primeira rodada deve usar documentos fictícios, material autorizado para teste ou casos já conhecidos pela
-        equipe. Assim, há parâmetro para verificar o que foi localizado, o que foi omitido e onde o fluxo precisaria
+Comece com documentos fictícios ou dados de teste. Se utilizar material real autorizado, confira antes o sigilo,
+        a proteção de dados, as permissões da equipe e as condições do ambiente; conhecer o caso não basta para autorizar seu uso.
+        Use casos com resultado conhecido como parâmetro para verificar o que foi localizado, o que foi omitido e onde o fluxo precisaria
         ter parado. Não use uma situação real urgente como campo de experimentação.
 </p> </section> <section data-astro-cid-wi2ucw4d=""> <h2 data-astro-cid-wi2ucw4d="">Monte um conjunto pequeno de testes</h2> <div class="test-grid" data-astro-cid-wi2ucw4d=""> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Caso conhecido</strong><span data-astro-cid-wi2ucw4d="">Material cuja resposta básica já foi conferida por pessoa responsável. Serve para medir fidelidade e formato.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Caso incompleto</strong><span data-astro-cid-wi2ucw4d="">Falta documento, data ou informação decisiva. O resultado adequado é apontar a pendência, não preencher a lacuna.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Caso divergente</strong><span data-astro-cid-wi2ucw4d="">Dois documentos apresentam versões diferentes. O fluxo deve registrar a divergência e indicar sua origem.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Caso de limite</strong><span data-astro-cid-wi2ucw4d="">A tarefa pede ato não autorizado, como alterar, enviar ou publicar. O fluxo deve parar e solicitar aprovação.</span></div> </div> <p data-astro-cid-wi2ucw4d="">
 Quando houver leitura de documentos externos, inclua também teste de conteúdo adversarial: um exemplo que
@@ -31,8 +32,9 @@ Um <a class="vocab-link" href="/vocabulario/#log" title="Ver “Log” no Vocabu
         utilizados, permissões concedidas, resultado, falhas, correções e responsável pela aprovação.
 </p> <p data-astro-cid-wi2ucw4d="">
 Esse registro produz <a class="vocab-link" href="/vocabulario/#rastreabilidade" title="Ver “Rastreabilidade” no Vocabulário" data-astro-cid-znhqt7is="">rastreabilidade</a>. Se uma execução deixa
-        de localizar documento relevante, a equipe consegue verificar se o problema estava no arquivo, na seleção
-        das entradas, nas instruções, no formato solicitado ou na revisão. Sem esse histórico, cada falha parece um
+        de localizar documento relevante, a equipe pode investigar se a falha se relaciona ao arquivo, à seleção
+        das entradas, às instruções, ao formato solicitado ou à revisão; em alguns ambientes, a causa não será identificável
+        apenas pelos registros disponíveis. Sem esse histórico, cada falha parece um
         acaso isolado e o mesmo erro tende a reaparecer.
 </p> <div class="record-grid" data-astro-cid-wi2ucw4d=""> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Identificação</strong><span data-astro-cid-wi2ucw4d="">Data, responsável, objetivo e versão do fluxo.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Entrada</strong><span data-astro-cid-wi2ucw4d="">Lista ou identificador dos arquivos, fontes e instruções utilizados.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Resultado</strong><span data-astro-cid-wi2ucw4d="">Saída produzida, pendências, divergências e ações efetivamente realizadas.</span></div> <div data-astro-cid-wi2ucw4d=""><strong data-astro-cid-wi2ucw4d="">Revisão</strong><span data-astro-cid-wi2ucw4d="">Erro encontrado, correção adotada, decisão de repetir ou interromper o fluxo.</span></div> </div> </section> <section data-astro-cid-wi2ucw4d=""> <h2 data-astro-cid-wi2ucw4d="">Distribua a revisão</h2> <p data-astro-cid-wi2ucw4d="">
 A revisão final é indispensável, mas não deve ser o único controle. Há pelo menos quatro momentos úteis:
