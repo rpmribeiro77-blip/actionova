@@ -19,7 +19,7 @@ Interface conversacional, função de apoio e arquitetura de execução são dim
       de apoio; outro, quem controla a sequência de operações. A literatura emprega essas denominações com fronteiras
       variáveis. Uma análise comparativa da OCDE também encontra elementos recorrentes — objetivo, produção de
       resultados ou ações e algum grau de autonomia —, sem eliminar diferenças entre as definições
-      (AVALOS-MONTIEL; RODRÍGUEZ-GARCÍA; MENDOZA, 2026; OCDE, 2026).
+      (AVALOS-MONTIEL; RODRÍGUEZ-GARCÍA; MENDOZA, 2026; OECD, 2026).
 </p> <nav class="page-index" aria-label="Nesta página" data-astro-cid-6xsoveui=""> <strong data-astro-cid-6xsoveui="">Nesta página</strong> <ol data-astro-cid-6xsoveui=""> <li data-astro-cid-6xsoveui=""><a href="#rotulos-e-funcoes" data-astro-cid-6xsoveui="">Interface, função e arquitetura</a></li> <li data-astro-cid-6xsoveui=""><a href="#workflow-e-agente" data-astro-cid-6xsoveui="">Workflow e agente</a></li> <li data-astro-cid-6xsoveui=""><a href="#exemplo-processual" data-astro-cid-6xsoveui="">Exemplo processual fictício</a></li> <li data-astro-cid-6xsoveui=""><a href="#permissoes-e-aprovacao" data-astro-cid-6xsoveui="">Permissões e aprovação</a></li> <li data-astro-cid-6xsoveui=""><a href="#escolha-e-conferencia" data-astro-cid-6xsoveui="">Escolha e conferência</a></li> </ol> </nav> <section id="rotulos-e-funcoes" data-astro-cid-6xsoveui=""> <h2 data-astro-cid-6xsoveui="">1. Distinga interface, função e arquitetura</h2> <p data-astro-cid-6xsoveui="">
 A revisão sistemática de Avalos-Montiel, Rodríguez-García e Mendoza identifica sobreposição terminológica
         entre <a class="vocab-link" data-vocab-auto="" href="/vocabulario/#chatbot" title="Ver “Chatbot” no Vocabulário">chatbot</a>, <a class="vocab-link" data-vocab-auto="" href="/vocabulario/#assistente-de-ia" title="Ver “Assistente de IA” no Vocabulário">assistente</a> virtual, <a class="vocab-link" data-vocab-auto="" href="/vocabulario/#agente" title="Ver “Agente” no Vocabulário">agente</a> conversacional e sistemas relacionados. Por isso, esta página não
@@ -47,8 +47,8 @@ As dimensões podem coexistir: um <a class="vocab-link" data-vocab-auto="" href=
 </p> <p data-astro-cid-6xsoveui="">
 As fontes técnicas também adotam recortes diferentes. Por exemplo, a documentação da OpenAI reserva a
         denominação “<a class="vocab-link" data-vocab-auto="" href="/vocabulario/#agente" title="Ver “Agente” no Vocabulário">agente</a>”, em seu contexto de construção de sistemas, para experiências conectadas a ferramentas
-        que podem executar ações; esta página usa “<a class="vocab-link" data-vocab-auto="" href="/vocabulario/#chatbot" title="Ver “Chatbot” no Vocabulário">chatbot</a>” também para nomear a interface conversacional e separa
-        esse aspecto da função de apoio e da arquitetura de execução. A distinção serve para analisar o sistema
+        que podem executar ações. Nesta página, “<a class="vocab-link" data-vocab-auto="" href="/vocabulario/#chatbot" title="Ver “Chatbot” no Vocabulário">chatbot</a>” também nomeia a interface conversacional, distinta
+        da função de apoio e da arquitetura de execução. A distinção serve para analisar o sistema
         observado, não para impor um vocabulário único ao setor
         (<a href="https://developers.openai.com/tracks/building-agents" data-astro-cid-6xsoveui="">documentação técnica da OpenAI</a>).
 </p> <p data-astro-cid-6xsoveui="">
@@ -71,7 +71,7 @@ Um <a class="vocab-link" href="/vocabulario/#workflow" title="Ver “Workflow”
         delas sem que o próprio modelo escolha todo o percurso. Na execução agêntica, o modelo participa da escolha
         do próximo passo, por exemplo, selecionando uma ferramenta conforme o que encontrou. Essa é uma distinção
         arquitetural, não uma escala de qualidade. A literatura técnica costuma separar fluxos predefinidos da
-        seleção dinâmica de etapas, mas reconhece que a terminologia varia (OCDE, 2026).
+        seleção dinâmica de etapas, mas reconhece que a terminologia varia (OECD, 2026).
 </p> <div class="comparison-table-wrap" role="region" aria-label="Comparação entre workflow e execução agêntica" tabindex="0" data-astro-cid-6xsoveui=""> <table data-astro-cid-6xsoveui=""> <caption data-astro-cid-6xsoveui="">Dois padrões de execução que podem usar modelos e ferramentas</caption> <thead data-astro-cid-6xsoveui=""> <tr data-astro-cid-6xsoveui=""><th scope="col" data-astro-cid-6xsoveui="">Aspecto</th><th scope="col" data-astro-cid-6xsoveui=""><a class="vocab-link" data-vocab-auto="" href="/vocabulario/#workflow" title="Ver “Workflow” no Vocabulário">Workflow</a> definido</th><th scope="col" data-astro-cid-6xsoveui="">Execução agêntica</th></tr> </thead> <tbody data-astro-cid-6xsoveui=""> <tr data-astro-cid-6xsoveui=""> <th scope="row" data-astro-cid-6xsoveui="">Quem determina a sequência?</th> <td data-astro-cid-6xsoveui="">O desenho do fluxo ou regras previamente definidas.</td> <td data-astro-cid-6xsoveui="">O modelo pode selecionar a próxima etapa com base no objetivo e no resultado anterior.</td> </tr> <tr data-astro-cid-6xsoveui=""> <th scope="row" data-astro-cid-6xsoveui="">Como entram as ferramentas?</th> <td data-astro-cid-6xsoveui="">São acionadas nas etapas previstas, segundo condições estabelecidas.</td> <td data-astro-cid-6xsoveui="">O modelo pode escolher entre as ferramentas disponíveis, dentro das instruções e dos controles.</td> </tr> <tr data-astro-cid-6xsoveui=""> <th scope="row" data-astro-cid-6xsoveui="">O que isso informa sobre o risco?</th> <td data-astro-cid-6xsoveui="">A previsibilidade do percurso pode facilitar a conferência; ainda é preciso validar cada saída e efeito.</td> <td data-astro-cid-6xsoveui="">A escolha dinâmica aumenta a necessidade de limitar permissões, observar a execução e prever pontos de parada.</td> </tr> </tbody> </table> </div> <p data-astro-cid-6xsoveui="">
 A diferença não é entre “sem IA” e “com IA”, nem entre sistema simples e sistema avançado. Um <a class="vocab-link" data-vocab-auto="" href="/vocabulario/#workflow" title="Ver “Workflow” no Vocabulário">workflow</a> pode
         conter decisões condicionais e várias chamadas a modelos; um <a class="vocab-link" data-vocab-auto="" href="/vocabulario/#agente" title="Ver “Agente” no Vocabulário">agente</a> pode operar sob um objetivo estreito,
@@ -91,7 +91,7 @@ Também convém separar <em data-astro-cid-6xsoveui=""><a class="vocab-link" dat
         coordenados, decomposição de tarefas e operação prolongada. A OCDE identifica essa diferença de ênfase, mas
         reconhece variação conceitual; por isso, nesta página, “execução agêntica” nomeia apenas o padrão em que o
         modelo escolhe dinamicamente etapas dentro de limites definidos, sem pressupor uma arquitetura multiagente
-        (OCDE, 2026).
+        (OECD, 2026).
 </p> <p data-astro-cid-6xsoveui="">
 Em uma integração por chamada de ferramenta, o modelo pode propor ou selecionar uma operação, mas a
         aplicação conectada interpreta essa chamada, executa — ou bloqueia — a função disponível e devolve o
